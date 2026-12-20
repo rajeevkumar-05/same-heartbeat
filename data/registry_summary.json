@@ -1,0 +1,46 @@
+{
+  "n_trials_pulled": 10925,
+  "n_with_qtc_cutoff": 9190,
+  "n_not_named": 3814,
+  "not_named_pct": 41.5,
+  "by_start_year": {
+    "2000-2009": {
+      "n_with_cutoff": 703,
+      "not_named_pct": 73.0
+    },
+    "2010-2014": {
+      "n_with_cutoff": 1280,
+      "not_named_pct": 53.1
+    },
+    "2015-2019": {
+      "n_with_cutoff": 2204,
+      "not_named_pct": 45.7
+    },
+    "2020-2022": {
+      "n_with_cutoff": 1861,
+      "not_named_pct": 35.5
+    },
+    "2023-2026": {
+      "n_with_cutoff": 2987,
+      "not_named_pct": 30.3
+    }
+  },
+  "by_sponsor_class": {
+    "INDUSTRY": {
+      "n_with_cutoff": 3566,
+      "not_named_pct": 33.1
+    },
+    "OTHER": {
+      "n_with_cutoff": 4792,
+      "not_named_pct": 46.1
+    },
+    "NIH": {
+      "n_with_cutoff": 557,
+      "not_named_pct": 47.8
+    },
+    "OTHER_GOV": {
+      "n_with_cutoff": 111,
+      "not_named_pct": 53.2
+    }
+  }
+}

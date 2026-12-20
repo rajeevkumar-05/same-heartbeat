@@ -2,3 +2,5 @@ __pycache__/
 .pytest_cache/
 data/raw/
 *.pyc
+data/registry_raw.jsonl
+data/registry_rows.json
