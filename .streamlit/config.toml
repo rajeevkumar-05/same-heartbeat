@@ -8,6 +8,12 @@ font="sans serif"
 
 [server]
 headless=true
+maxUploadSize=5
+enableXsrfProtection=true
 
 [browser]
 gatherUsageStats=false
+
+[client]
+toolbarMode="viewer"
+showErrorDetails="none"

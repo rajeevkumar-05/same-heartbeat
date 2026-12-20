@@ -1,5 +1,5 @@
-streamlit>=1.40
-pandas
-numpy
-altair
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+altair==6.4.0
 scikit-learn==1.10.0

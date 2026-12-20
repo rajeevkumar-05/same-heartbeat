@@ -36,3 +36,16 @@ def test_check_partly_named():
 
 def test_check_no_limit():
     assert check("* No congenital long QT syndrome")["verdict"]["status"] == "none"
+
+
+def test_nct_normalised_and_validated():
+    import pytest
+    from sameheartbeat.checker import TrialLookupError, normalise_nct
+    assert normalise_nct(" nct03321929 ") == "NCT03321929"
+    with pytest.raises(TrialLookupError):
+        normalise_nct("hello")
+
+
+def test_huge_text_is_capped():
+    r = check("* QTc > 470 msec\n" + "x" * 100_000)
+    assert r["verdict"]["status"] == "unnamed"

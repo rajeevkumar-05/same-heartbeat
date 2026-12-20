@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+import urllib.error
 import urllib.request
 
 import numpy as np
@@ -15,15 +16,39 @@ from .registry import NAMED
 
 API_ONE = "https://clinicaltrials.gov/api/v2/studies/{nct}?fields=NCTId,BriefTitle,EligibilityModule"
 NCT_RE = re.compile(r"^NCT\d{8}$")
+MAX_TEXT = 30_000   # characters; real eligibility sections are far shorter
+
+
+class TrialLookupError(Exception):
+    """A user-facing reason the trial could not be fetched."""
+
+
 MS_NUM = re.compile(r"(?<![\d.])([3-6]\d{2})(?!\d)")
 
 
-def fetch_trial(nct: str, timeout: int = 20) -> dict:
-    nct = nct.strip().upper()
+def normalise_nct(nct: str) -> str:
+    nct = (nct or "").strip().upper().replace(" ", "")
     if not NCT_RE.match(nct):
-        raise ValueError("A trial ID looks like NCT01234567")
-    with urllib.request.urlopen(API_ONE.format(nct=nct), timeout=timeout) as r:
-        s = json.load(r)["protocolSection"]
+        raise TrialLookupError("A ClinicalTrials.gov ID looks like NCT01234567 (NCT and 8 digits).")
+    return nct
+
+
+def fetch_trial(nct: str, timeout: int = 15) -> dict:
+    nct = normalise_nct(nct)
+    req = urllib.request.Request(API_ONE.format(nct=nct), headers={"Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            s = json.load(r)["protocolSection"]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            raise TrialLookupError(f"{nct} was not found on ClinicalTrials.gov.") from e
+        raise TrialLookupError(f"ClinicalTrials.gov answered with an error ({e.code}). Try again, "
+                               "or paste the eligibility text instead.") from e
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        raise TrialLookupError("ClinicalTrials.gov could not be reached. Paste the eligibility "
+                               "text instead.") from e
+    except (KeyError, ValueError) as e:
+        raise TrialLookupError("ClinicalTrials.gov sent an unexpected answer.") from e
     return {"nct": nct, "title": s["identificationModule"].get("briefTitle", ""),
             "criteria": s.get("eligibilityModule", {}).get("eligibilityCriteria", "")}
 
@@ -44,6 +69,7 @@ def flip_share(ecgs: pd.DataFrame, limit: int) -> dict:
 
 
 def check(criteria: str, model=None, ecgs: pd.DataFrame | None = None) -> dict:
+    criteria = (criteria or "")[:MAX_TEXT]
     lines = split_lines(criteria)
     named_anywhere = sorted({m.group(0) for m in NAMED.finditer(criteria or "")})
     out = []
