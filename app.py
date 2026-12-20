@@ -173,7 +173,7 @@ with tab_over, safe("overview"):
         bd = pd.DataFrame({"Time (ms)": beat["t_ms"], "mV": beat["mv"]})
         bd = bd[bd["Time (ms)"].between(250, 950)]
         band = alt.Chart(pd.DataFrame({"a": [beat["qrs_on_ms"]], "b": [beat["t_off_ms"]]})).mark_rect(
-            color=FRID, opacity=.10).encode(x="a:Q", x2="b:Q")
+            color=FRID, opacity=.10).encode(x=alt.X("a:Q", scale=alt.Scale(domain=[250, 950], nice=False, zero=False)), x2="b:Q")
         trace = alt.Chart(bd).mark_line(strokeWidth=2, color=INK).encode(
             x=alt.X("Time (ms):Q", title="Time (ms)", scale=alt.Scale(domain=[250, 950], nice=False)),
             y=alt.Y("mV:Q", title="Lead II (mV)"),
