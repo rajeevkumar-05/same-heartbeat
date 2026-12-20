@@ -1,0 +1,112 @@
+{
+  "source": "PTB-XL+ v1.0.1 12SL features + PTB-XL v1.0.3 metadata (PhysioNet, CC BY 4.0)",
+  "cohort": "adults >= 18 y with QT and RR present; one row per ECG",
+  "engine_check": {
+    "scalar_engine_agrees_on_200_rows": true,
+    "QTcB_vs_12SL": {
+      "n": 21666,
+      "median_abs_diff_ms": 1.0,
+      "share_within_2ms": 0.9204
+    },
+    "QTcF_vs_12SL": {
+      "n": 21666,
+      "median_abs_diff_ms": 1.0,
+      "share_within_2ms": 0.9999
+    },
+    "QTcFram_vs_12SL": {
+      "n": 21666,
+      "median_abs_diff_ms": 3.0,
+      "share_within_2ms": 0.4398
+    }
+  },
+  "borad_limits": {
+    "limits_ms": {
+      "male": 450,
+      "female": 470
+    },
+    "n_ecgs": 21666,
+    "n_patients": 18752,
+    "ineligible_pct": {
+      "Bazett": 18.11,
+      "Fridericia": 8.46,
+      "Framingham": 7.43,
+      "Hodges": 8.01
+    },
+    "bazett_vs_fridericia_flip_n": 2293,
+    "bazett_vs_fridericia_flip_pct": 10.58,
+    "excluded_by_bazett_only_n": 2191,
+    "excluded_by_fridericia_only_n": 102,
+    "any_formula_flip_pct": 12.82,
+    "by_heart_rate": {
+      "<60": {
+        "n": 3927,
+        "ineligible_bazett_pct": 5.91,
+        "ineligible_fridericia_pct": 8.51,
+        "bazett_vs_fridericia_flip_pct": 2.6
+      },
+      "60-80": {
+        "n": 11419,
+        "ineligible_bazett_pct": 13.92,
+        "ineligible_fridericia_pct": 8.28,
+        "bazett_vs_fridericia_flip_pct": 5.64
+      },
+      "80-100": {
+        "n": 4750,
+        "ineligible_bazett_pct": 29.45,
+        "ineligible_fridericia_pct": 8.65,
+        "bazett_vs_fridericia_flip_pct": 20.8
+      },
+      ">100": {
+        "n": 1570,
+        "ineligible_bazett_pct": 44.78,
+        "ineligible_fridericia_pct": 9.17,
+        "bazett_vs_fridericia_flip_pct": 35.61
+      }
+    }
+  },
+  "grade3_500ms": {
+    "limits_ms": {
+      "male": 500,
+      "female": 500
+    },
+    "n_ecgs": 21666,
+    "n_patients": 18752,
+    "ineligible_pct": {
+      "Bazett": 3.43,
+      "Fridericia": 1.38,
+      "Framingham": 1.07,
+      "Hodges": 1.24
+    },
+    "bazett_vs_fridericia_flip_n": 470,
+    "bazett_vs_fridericia_flip_pct": 2.17,
+    "excluded_by_bazett_only_n": 457,
+    "excluded_by_fridericia_only_n": 13,
+    "any_formula_flip_pct": 2.67,
+    "by_heart_rate": {
+      "<60": {
+        "n": 3927,
+        "ineligible_bazett_pct": 0.81,
+        "ineligible_fridericia_pct": 1.15,
+        "bazett_vs_fridericia_flip_pct": 0.33
+      },
+      "60-80": {
+        "n": 11419,
+        "ineligible_bazett_pct": 2.3,
+        "ineligible_fridericia_pct": 1.42,
+        "bazett_vs_fridericia_flip_pct": 0.88
+      },
+      "80-100": {
+        "n": 4750,
+        "ineligible_bazett_pct": 5.41,
+        "ineligible_fridericia_pct": 1.22,
+        "bazett_vs_fridericia_flip_pct": 4.19
+      },
+      ">100": {
+        "n": 1570,
+        "ineligible_bazett_pct": 12.23,
+        "ineligible_fridericia_pct": 2.23,
+        "bazett_vs_fridericia_flip_pct": 10.0
+      }
+    }
+  }
+}
