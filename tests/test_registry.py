@@ -28,3 +28,17 @@ def test_frederick_is_not_fridericia():
 
 def test_no_qt_rule():
     assert classify("* ECOG 0-1\n* Creatinine <= 1.5 x ULN")["label"] == "no_cutoff"
+
+
+def test_msecs_and_seconds_and_unitless_limits():
+    assert classify("* QTc interval >= 470 msecs")["label"] == "not_named"
+    assert classify("* QTc interval >0.47 seconds")["label"] == "not_named"
+    assert classify("* QTc > 450 for men and >470 for women")["label"] == "not_named"
+
+
+def test_plain_qt_limit_counts():
+    assert classify("* QT interval male >= 450 ms, female >= 470 ms")["label"] == "not_named"
+
+
+def test_unitless_number_must_not_be_a_lab_value():
+    assert classify("* QT prolonging drugs not allowed; platelets > 100 x 10^9/L")["label"] == "no_cutoff"

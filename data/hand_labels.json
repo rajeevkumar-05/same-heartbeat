@@ -1,0 +1,1682 @@
+{
+ "guideline": "qtc_unnamed: a limit on QT or QTc (ms or seconds) with no correction method named in the line, unless the line says absolute/uncorrected QT. qtc_named: such a limit with a formula named in the line (any spelling, incl. QTcF/QTcB). other: no limit in the line. Labelled by Claude reading each line on 2026-12-20; spot-check recommended.",
+ "dev": [
+  {
+   "nct": "NCT01433991",
+   "text": "19. Prolongation of QTc interval to greater than 480 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00672295",
+   "text": "Pts who have following cardiac conditions: uncontrolled angina or myocardial infarction within past 6 months; diagnosed or suspected congenital long QT syndrome; Any history of clinically significant ventricular arrhythmias; Prolonged QTc interval on pre-entry electrocardiogram on both Fridericia \\& Bazett's correction; uncontrolled hypertension",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07409272",
+   "text": "Participant has had a myocardial infarction, unstable angina or coronary artery bypass surgery within 6 months prior to randomization or currently has an uncontrolled illness including but not limited to symptomatic congestive heart failure, clinically significant cardiac disease (e.g., cardiomyopathy, infiltrative cardiac disease, etc.), unstable angina pectoris, cardiac arrhythmia, obligate use of a cardiac pacemaker or long QT interval (QT) syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07409272",
+   "text": "Participant has a corrected QT interval by Fridericia (QTcF) (single electrocardiogram \\[ECG\\]) \\> 470 msec during the screening period.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04458389",
+   "text": "7. Severe cardiovascular disease, such as NYHA class III or IV congestive heart failure. A history of myocardial infarction, poorly controlled arrhythmias (including QTc interphase \u2265450 ms in men and \u2265470 ms in women, as calculated by the Fridericia formula), or cerebrovascular accidents (including temporary ischemic attacks), deep vein thrombosis, and pulmonary embolism in the 6 months prior to screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07789574",
+   "text": "Congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07789574",
+   "text": "QTc \\>450 msec on screening ECG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06789679",
+   "text": "Known HIV infection or AIDS history. Active syphilis. Active tuberculosis. Active infections. Uncontrolled hypertension, symptomatic heart failure (NYHA II-IV), unstable angina, myocardial infarction within the last 6 months, or QTc prolongation or arrhythmia risk.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06789679",
+   "text": "Note: Participants with baseline QTc \\>470 msec (female) / 450 msec (male), hypokalemia, long QT syndrome, resting heart rate \\>100 bpm in atrial fibrillation, or severe valvular heart disease are excluded.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05601973",
+   "text": "Prolonged corrected QTcF \\>470 msec, clinically-significant cardiac arrhythmia (e.g., atrial fibrillation with uncontrolled rate) or abnormalities in conduction or morphologiy of electrocardiogram (ECG) (e.g., complete left bundle branch block, third- or second-degree heart block, PR interval \\>250 msec), or electrophysiologic disease (eg, placement of implantable cardioverter defibrillator).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05601973",
+   "text": "Any factors that increase the risk of QTc prolongation or risk of arrhythmic events such as, hypokalemia, congenital long QT syndrome, family history of long QT syndrome, or unexplained sudden death under 40 years in first degree relatives or any concomitant medications known to prolong QT interval or induce TdP.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06144723",
+   "text": "8. Receiving medication that is known to prolong the QT interval or may lead to torsade de pointes.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06008925",
+   "text": "13. history of serious cardiovascular disease: 1) ventricular arrhythmia requiring clinical intervention; 2) QTc interval \\> 480 ms; 3) Acute coronary syndrome, congestive heart failure, stroke or other Grade III or higher cardiovascular events within 6 months; 4) New York Heart Association (NYHA) functional classification \u2265 II or left ventricular ejection fraction (LVEF) \\< 40%; 5) uncontrolled hypertension after treatment (as judged by the investigator).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00118092",
+   "text": "QTc \\< 450 msec for male patients",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00118092",
+   "text": "No congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00118092",
+   "text": "No concurrent medications that would prolong QTc",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06530550",
+   "text": "3. Unable to discontinue medications that may prolong the QT interval (such as antiarrhythmic drugs) during the study period;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06590558",
+   "text": "Prophylactic antiemetics may be administered according to standard practice. The routine use of standard antiemetics, including 5-HT3 blockers, such as granisetron, ondansetron, or an equivalent agent, is allowed as needed, as long as corrected QT (QTc) interval on baseline electrocardiogram (ECG) \\< 480 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06590558",
+   "text": "Patients with congenital long QT syndrome, bradyarrhythmias, or taking drugs known to prolong the QT interval",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05212987",
+   "text": "5\\. Patients take drugs (mainly Ia, Ic, class III anti-arrhythmia drugs) that will prolong the QTc interval or have risk factors for extending the QTc interval;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05212987",
+   "text": "1. screening period in research center 3 times of 12 lead ECG measurement, according to the instrument of QTc formula for calculating the average three times, QTc\\>470 ms for female and QTc\\>450 ms for male.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07619235",
+   "text": "5. QTc interval \\> 450 ms (male) or \\> 470 ms (female) (QTc calculated using the Fridericia formula; if abnormal, repeat ECG three times at 2-minute intervals and use the average value).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05330377",
+   "text": "11. Participant has long QT Syndrome at screening.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05330377",
+   "text": "12. Participant has a Fridericia-corrected QT interval (QTcF) \\> 450 msec (average of triplicate determinations). Prolonged QTc interval associated with bundle branch block or pacemaking is permitted with written approval of the Principal Investigator (PI).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07751471",
+   "text": "6. Corrected QT interval (QTcF) \\>500 ms (participants with implanted pacemakers are exempt).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00423306",
+   "text": "3. Cardiac arrhythmias requiring anti-arrythmics (excluding beta blockers or digoxin for chronic stable atrial fibrillation) or QTc greater than 450 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04454151",
+   "text": "6. Long QT interval per ECG, or consumption of drugs that may cause prolonged QT.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04454151",
+   "text": "7. Molecular evidence of variant for the congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06063343",
+   "text": "2. Any clinically significant abnormalities in physical examination, ECG (e.g., QTcF\\>450 ms for males/\\>460 ms for females), clinical chemistry, hematology, or urinalysis results at screening, as judged by the Investigator.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00526656",
+   "text": "Ongoing cardiac dysrhythmias of NCI CTCAE grade \u2265 2, atrial fibrillation of any grade, or prolongation of the QTc interval to \\> 450 msec for males or \\> 470 msec for females",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05061251",
+   "text": "Unstable cardiac dysrhythmias or persistent prolongation of the QTc interval to \\>450 msec for males or \\>470 msec for females",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04034927",
+   "text": "Resting electrocardiogram (ECG) with corrected QT interval (QTc) \\> 470 msec on two or more time points within a 24-hour period, or a family history of long QT syndrome. If an initial ECG is within normal limits, a repeat ECG is not required.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05607199",
+   "text": "14. The QTcF (corrected QT interval Fridericia method) value in the screening ECG greater than 450 ms in males and greater than 460 ms in females.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00830869",
+   "text": "11. QTc \\>470 milliseconds (msec) on a 12-lead electrocardiogram (ECG) obtained during the screening period.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07589972",
+   "text": "3. Grade \u22652 myocardial ischemia, myocardial infarction, arrhythmia (QTc \u2265450 ms for males, QTc \u2265470 ms for females), or grade \u22652 congestive heart failure (NYHA classification).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04942054",
+   "text": "\u22646 months H/o MI/unstable angina, ongoing \\> G2 cardiac dysrhythmia, prolonged QTcF/ uncontrolled AF, coronary/peripheral artery bypass graft, HF of NYHA\\_Class II or greater and CVA (+TIA)",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02377752",
+   "text": "Have a corrected QT interval of greater than 470 milliseconds (msec) on screening electrocardiogram (ECG)",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01407380",
+   "text": "14. History of or ongoing cardiac dysrhythmias requiring treatment, atrial fibrillation of any grade, or persistent prolongation of the QTc (Fridericia) interval to \\> 450 msec for males or \\> 470 msec for females.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06431594",
+   "text": "Mean Fridericia-corrected QT interval (QTcF) QTcF \\>450 msec or QTcF \\>480 msec for participants with bundle branch blocK;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07718243",
+   "text": "Mean resting corrected QT interval (QTc) \\> 470 msec obtained from 3 consecutive electrocardiograms (ECGs) within 5 minutes of each other.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07718243",
+   "text": "Known congenital QT syndrome or history of torsades de pointes. Any clinically significant abnormalities in rhythm, conduction or morphology of resting ECG, e.g. complete left bundle branch block, third degree heart block. Controlled atrial fibrillation is allowed.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03715478",
+   "text": "1. QTc interval \u2265 470 msecs. NOTE: The QT interval should be corrected for the heart rate by Fridericia's formula (QTcF)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00866333",
+   "text": "8. History of pericarditis or pericardial effusion that had required medical or surgical intervention in the last 6 months, or myocardial infarction or arterial thromboembolic events within 6 months, or experiencing severe or unstable angina, or New York Heart Association (NYHA) Class III or IV disease or a QTc interval \\>0.47 seconds.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02933801",
+   "text": "ECG abnormalities of Q-wave infarction, unless identified \u2265 6 months prior to registration or QTc interval \\>480 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00949988",
+   "text": "Diagnosed congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00949988",
+   "text": "Prolonged QTcF interval on pre-entry ECG (\\> 450 msec)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00949988",
+   "text": "Medications that prolong QT Interval",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00949988",
+   "text": "Subjects enrolled in this study should not take or begin to take concomitant medications known to prolong the QT interval. If such medications are already being taken by the patient before study starts, a wash-out period of \u2265 7days is required prior to starting dasatinib. Medications known to prolong the QT interval and/or are generally accepted to have a risk of causing Torsades de Pointes ventricular arrhythmia are (see http://www.qtdrugs.org/medical-pros/drug-lists/drug-lists.htm):",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00949988",
+   "text": "Cisapride, bepridil, droperidol, methadone, arsenic, chloroquine, domperidone, halofantrine, levomethadyl, pentamidine, sparfloxacin, lidoflazine Should the Investigator believe that beginning therapy with a potentially QT prolonging medication (other than the ones explicitly prohibited) is vital to an individual subject's care, the Investigator must check that the subject's prior on-therapy ECG has not shown a QTcF \u2265 450 msec or an increase in QTc \u2265 60 msec over the baseline value.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04301375",
+   "text": "Long QT Syndrome or family history of idiopathic sudden death or congenital long QT syndrome or any of the following: o Risk factors for Torsades de Pointe including uncorrected hypokalemia or hypomagnesemia, history of cardiac failure or history of clinically significant/symptomatic bradycardia",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04301375",
+   "text": "Corrected QT\\> 500 msec or conduction abnormality in the previous 12 months.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05834244",
+   "text": "10. Corrected QT interval (QTc) \\> 480 msec or history of Torsades de pointes",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04257110",
+   "text": "11. QTc interval \\>/= 450 msecs for male or \\>/= 470 msecs for female \\[Fridericia's formula: QTcF=QT msec/(RR sec)0.33).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06711471",
+   "text": "17. History of ventricular tachycardia or torsades de pointes. Any resting ECG with significant clinical abnormalities in rhythm, conduction, or morphology, such as QTc \\> 450 msec for males, QTc \\> 470 msec for females, complete left bundle branch block, or third-degree atrioventricular block.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04547621",
+   "text": "9. Suffering from severe cardiovascular disease: myocardial ischemia or myocardial infarction above grade II, poorly controlled arrhythmias (including men with QTc interval \u2265 450 ms, women \u2265 470 ms); according to NYHA criteria, grades III to IV Insufficient function, or cardiac color Doppler ultrasound examination indicates left ventricular ejection fraction (LVEF) \\<50%;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07686926",
+   "text": "1\uff09Heart failure \\> New York Heart Association (NYHA) class II; 2\uff09Unstable angina pectoris; 3\uff09Myocardial infarction within 1 year; 4\uff09Clinically significant supraventricular or ventricular arrhythmias requiring treatment; 5\uff09Long QT syndrome, with QTcF \\> 450 ms (male) or QTcF \\> 470 ms (female). 9.History of primary immunodeficiency or active autoimmune disease, or current use of immunosuppressants or systemic corticosteroids (\u2265 10 mg/day prednisone or equivalent) continuing within 2 weeks prior to enrollment.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04043676",
+   "text": "10. Have normal QTcF interval on screening ECG evaluation, defined as QTcF of \u2264 450 ms in males or \u2264 470 ms in females.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04043676",
+   "text": "18. Patients who are currently receiving treatment with any medications that have the potential to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06158269",
+   "text": "7. Clinically significant heart diseases: myocardial infarction before screening, or unstable or uncontrollable diseases related to or affecting cardiac function (such as unstable angina, congestive heart failure, New York Heart Association classification III-IV). Uncontrolled arrhythmia or clinically significant electrocardiogram (ECG) abnormalities. During screening, the 12-lead ECG showed a corrected QT interval (QTc) of \\> 470 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00278070",
+   "text": "heart rate corrected interval (QTc) \\> 450 msec for males or \\> 470 msec for females.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03206073",
+   "text": "Mean QT interval corrected for heart rate (QTc) greater than or equal to 470 ms calculated from 3 electrocardiograms (ECGs) using Fredericia's Correction",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02752035",
+   "text": "Subject with mean Fridericia-corrected QT interval (QTcF) \\> 480 ms at screening based on central reading.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02752035",
+   "text": "Subject with a history of Long QT Syndrome at screening.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04182724",
+   "text": "6\uff0eSubjects with poor-controlled arterial hypertension (systolic blood pressure\\> 140 mmHg and diastolic blood pressure \\> 90 mm Hg) despite standard medical management; Coronary heart disease greater than Class \u2160; \u2160-level arrhythmia (including QT interval prolongation, for man \u2265 450 ms, for woman \u2265 470 ms) together with Class \u2160 cardiac dysfunction; Patients with positive urinary protein;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05218226",
+   "text": "Pre-existing cardiac disease, including congestive heart failure of New York Heart Association \\[NYHA\\] Grade III/IV, arrhythmia requiring treatment or myocardial infarction within the last 6 months. No arrhythmia known to increase the risk of thrombotic events (e.g. atrial fibrillation), or patients with a QT \\>450msec or QTc \\> 480 for patients with a Bundle Branch Block;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03283696",
+   "text": "Have a Fridericia's QT corrected interval (QTcF) interval of \\>450 milliseconds (msec) for males and \\>470 msec for females on screening electrocardiogram (ECG) utilizing Fridericia's correction.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06759090",
+   "text": "4: Performance status PS score 0-2; 5: Expected survival period \\>= 3 months; 6: According to the RECIST1.1 criteria, the patient has at least one measurable lesion present; 7: Good organ function levels: \u2022 ANC\\>=1.5\u00d710\\^9/L; \u2022 PLT\\>=75\u00d710\\^9/L; \u2022 Hb\\>=80 g/L; \u2022 TBIL\\<=1.5\u00d7ULN; \u2022 ALT and AST\\<=3\u00d7ULN; For patients with liver metastases, ALT and AST\\<=5\u00d7ULN; \u2022 Cr\\<=1.5\u00d7ULN, if Cr\\>1.5\u00d7ULN, then Ccr\\>50ml/min (calculated by Cockcroft-Gault formula); \u2022 LVEF\\>=50%; \u2022 Fridericia corrected QT interval (QTcF) \\<450 ms for males, \\<470 ms for females.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07150767",
+   "text": "9. Congestive heart failure with cardiac function \u2265 NYHA class III; Acute myocardial infarction or unstable angina within 6 months prior to dosing; Left ventricular ejection fraction (LVEF) \\<50%; Corrected QTc interval (corrected by Fridericia's formula) \\> 450 msec for males and \\>470 msec for females, or risk factors for torsades de pointes, such as clinically significant hypokalemia, family history of long QT syndrome, or familial history of cardiac arrhythmias (eg, preexcitation syndrome) as judged by the investigator;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04711161",
+   "text": "QTc \\>480 msec be excluded from the study",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02506556",
+   "text": "History or current evidence of clinically significant cardiac arrhythmias, atrial fibrillation and/or conduction abnormality, e.g. congenital long QT syndrome, high-grade/complete AV-blockage",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02506556",
+   "text": "QT interval adjusted according to Fredericia (QTcF) \\> 480 msec on screening ECG.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02506556",
+   "text": "Patient who is currently receiving medication with a known risk of prolonging the QT interval or inducing Torsades de Pointes (TdP) and the treatment cannot either be discontinued or switched to a different medication prior to starting study drug treatment.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06028633",
+   "text": "10. Has a LVEF below the institutional (or local laboratory) normal range, as determined by echocardiogram (ECHO). OR has Prolongation of QTcF interval to \\>480 ms according to ECG.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03934684",
+   "text": "Active congestive heart failure (New York Heart Association \\[NYHA\\] Class III to IV), symptomatic ischemia, uncontrolled arrhythmias, clinically significant echocardiogram (ECHO) abnormalities, screening ECG with corrected QT interval (QTc) of \\> 470 msec, pericardial disease, or myocardial infarction within 4 months prior to enrollment.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07261215",
+   "text": "1. Long QT syndrome or QTc interval \\>480 ms.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01888952",
+   "text": "Corrected QT interval (QTc) prolongation (defined as a QTc \\>450 msec for males and \\>470 msec for females \\[Fridericia's correction\\]) or other clinically significant ECG abnormalities as assessed by the investigator.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07336953",
+   "text": "Electrocardiogram (ECG) showing QTc interval \u2264 480 ms;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05865002",
+   "text": "14. QTc (Bazzett) interval \\>460 ms on ECG at screening and/or at Cycle 1 Day 1 pre-dose.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06990516",
+   "text": "10. QTc \u2264470 msec;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06739265",
+   "text": "History of acute myocardial infarction or unstable angina, congestive heart failure, symptomatic arrhythmias, or significant QT interval prolongation (men \\>450 ms, women \\>470 ms) within the past 6 months;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05274997",
+   "text": "2.5\u00d7ULN Note: \u2264 5 \u00d7 ULN if there is liver involvement by lymphoma Renal CrCl calculated by Cockcroft-Gault formula CrCl \u226550 mL/min Coagulation INR \\< 1.5 without anti-coagulation therapy Activated partial thromboplastin time aPTT \u22641.5 ULN Cardiac Left ventricular ejection fraction LVEF \u2265 50% by an echocardiogram (ECHO) or multigated acquisition scan (MUGA). QTcF \\<470 ms Abbreviations: CrCl=creatinine clearance; RBC=red blood cell; QTcF=QT interval corrected using Fridericia's formula; ULN=upper limit of normal.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05274997",
+   "text": "2\\. Has clinically significant (i.e., active) cardiovascular disease: cerebral vascular accident/stroke (\\<6 months prior to enrollment), myocardial infarction (\\<6 months prior to enrollment), unstable angina, congestive heart failure (New York Heart Association Classification Class \u2265II), or serious cardiac arrhythmia requiring medication, any other cardiac disorder not suitable for participation in this study based on the judgment of the investigator. Note: During the treatment period, patients should not take medication that may prolong the QT (such as antiarrhythmic drugs).",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05274997",
+   "text": "18\\. Use of any drug that may result in QT prolongation (e.g., antiarrhythmic agents) cannot be interrupted during the study.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06171750",
+   "text": "baseline electrocardiogram (EKG) without evidence of acute ischemia or prolonged QTc interval \\> 460 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00953459",
+   "text": "No ongoing cardiac dysrhythmias of grade \u2265 2, atrial fibrillation of any grade, or QTc interval \\> 450 msec for males or \\> 470 msec for females",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04872608",
+   "text": "Screening ECG with rate-corrected (using Friderica's correction) QT interval (QTcF) of \\>480 msec or a history of cardiac arrythmias",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03228277",
+   "text": "4. Any history or presence of clinically relevant cardiovascular abnormalities such as uncontrolled hypertension, congestive heart failure NYHA classification of III or IV, unstable angina or poorly controlled arrhythmia as determined by the investigator. Myocardial infarction within 6 months prior to enrolment. Increased QTc interval \\> 450 ms on screening ECG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05009992",
+   "text": "No history of congestive heart failure or family history of long QT syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05009992",
+   "text": "ECG must be obtained to verify the Corrected QT Interval (QTc). If an abnormal reading is obtained, the ECG should be repeated in triplicate. QTC \\< 470 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05009992",
+   "text": "No history of congestive heart failure or family history of long QT syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05009992",
+   "text": "5 half-lives from any drugs known to prolong the QTc interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05009992",
+   "text": "Corrected QT interval \\> 470 msec (based on mean from triplicate electrocardiogram) during screening.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05857982",
+   "text": "3.Impaired cardiac function or significant heart disease, including but not limited to: a) Myocardial infarction or viral myocarditis within 6 months before screening. b) Existing heart disease requiring treatment at the time of screening, such as unstable angina pectoris, chronic congestive heart failure (NYHA\u22652), arrhythmia, valve disease, etc., or persistent myocardial disease. c) QTc interval\\>480ms at screening or long QTc syndrome. d) Ejection fraction less than 50% at screening or lower than the lower limit of the study center's examination value range.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06037018",
+   "text": "15. Existence of congenital long QT syndrome, QTcF \\> 450 msec (for male) or 470 msec (for female), use of cardiac pacemaker, left ventricular ejection fraction (LVEF) \\<50%, clinically significant arrhythmia that requires intervention, cardiac troponin I or T \\> 2.0 ULN, poorly controlled diabetes (HbA1c \\> 9%), hypertension (systolic pressure \\> 160 mmHg or diastolic pressure \\> 100mmHg), or other medical conditions as determined by the Investigator. Patients with stable atrial fibrillation or flutter are eligible for study entry at the discretion of the Investigator;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04980404",
+   "text": "Current or history of ventricular or life-threatening arrhythmias or diagnosis of long-QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04980404",
+   "text": "QTc interval (i.e., Friderica's correction \\[QTcF\\]) \u2265 450 ms or other factors that increase the risk of QT prolongation or arrhythmic events (e.g., heart failure, hypokalemia, family history of long QT interval syndrome) at screening",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07266285",
+   "text": "Cannot avoid use of moderate or strong CYP3A4 inhibitors or inducers; CYP2C19 substrates or OAT2 substrates with narrow therapeutic index; or drugs that prolong the QT interval throughout the study",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02539719",
+   "text": "Uncontrolled cardiac disease, or myocardial infarction within the last 12 months, or left ventricular ejection fraction (LVEF) \\< 50%, or QTcF interval \\> 470 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02000596",
+   "text": "15. Normal QTc interval defined on EKG as QTc \u2264 440 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02000596",
+   "text": "5. Current use of drugs known to prolong the QTc interval including Class Ia and III antiarrhythmics or history of congenital long QTc syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01136499",
+   "text": "Congenital long QT syndrome,",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01136499",
+   "text": "Mean corrected QT interval (QTcF - n \u2265 3) \u2265 450 msec on screening ECG,",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01136499",
+   "text": "Current treatment with any of the medications listed in appendix 04, if the treatment cannot be discontinued or switched to a different medication prior to starting study drug. The medications listed in appendix 04 have a relative risk of prolonging the QT interval, or inducing Torsades de Pointes, or inhibit CYP3A4/5.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05877924",
+   "text": "4. Subjects with prolonged QT/QTc interval in the screening period electrocardiogram);",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02732171",
+   "text": "EKG demonstrating QTC \\> 480 ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01802450",
+   "text": "Myocardial infarction within 6 months of enrolment date Uncontrolled angina or congestive heart failure within 3 months of enrolment date Left ventricular ejection fraction (LVEF) \\< 40% Significant cardiac conduction abnormality, including history of clinically-significant ventricular arrhythmia (such as ventricular tachycardia, ventricular fibrillation, or Torsades de Pointes), history of third degree heart block or diagnosed congenital long QT syndrome, and/or prolonged QTc/f interval \\> 450 msec on baseline ECG.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07691775",
+   "text": "QTc \\> 460 msec; Serum Albumin \\< 2.8 mg/mL; Total Bilirubin \\> 3.0 mg/mL; ALT \u2265 400 U/L and/or AST \u2265 400 U/L; Creatinine \\< 0.5 mg/dL or \\> 1.4 mg/dL; eGFR \\< 60 mL/min/1.73 m2",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07179328",
+   "text": "30. Subjects with a family or personal history of QT prolongation or taking concomitant medications known to cause QTc prolongation, or QT prolongation observed on screening ECG (QTc \\> 450 for men and \\>470 for women).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02439489",
+   "text": "QTc \\> 480 msec; Congenital long QT syndrome",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05084872",
+   "text": "History of ophthalmic disease and / or cardiac conduction disorders, in particular the prolongation of the QT interval as well as the risk factors for prolongation of the QT interval, such as heart disease (heart failure, myocardial infarction), pro-arrhythmic conditions (eg bradycardia \\<50 bpm), history of ventricular dysrhythmias, uncorrected hypokalemia and / or hypomagnesemia, concomitant treatment with interval prolonging agents QTagainst-indicating the use of hydroxychloroquine",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05302037",
+   "text": "Mean resting corrected QT interval (QTc) \\> 470 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05824468",
+   "text": "9. Clinically significant cardiovascular diseases, including but not limited to congestive heart failure (New York heart association \\[NYHA\\] class \\> 2), unstable or severe angina, severe acute myocardial infarction within 6 months before enrollment, supraventricular or ventricular arrhythmia which need medical intervention, or QT interval male \u2265 450 ms, female \u2265 470 ms.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05138146",
+   "text": "6. 3 consecutive 12-ECG average corrected QT intervals (QTcF)\\> 450 ms (male) or (QTcF)\\> 470 ms (female) in the resting state;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04294628",
+   "text": "Patients with a Fridericia's formula-corrected QT interval (QTcF) prolongation to \\> 470 ms (females) or \\> 450 ms (males) based on average of the screening triplicate 12-lead electrocardiogram (ECG)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04858334",
+   "text": "Patient must not have resting electrocardiogram (ECG) indicating uncontrolled, potentially reversible cardiac conditions, as judged by the investigator (e.g. unstable ischemia, uncontrolled symptomatic arrhythmia, congestive heart failure, corrected QT \\[QTc\\] prolongation \\> 500 ms, electrolyte disturbances, etc.) or have congenital long QT syndrome",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03745911",
+   "text": "Baseline prolongation of the rate-corrected QT interval (QTc) (e.g., repeated demonstration of QTc interval \\> 480 milliseconds, or history of congenital long QT syndrome, or torsades de pointes).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00821080",
+   "text": "Previous history of QTc prolongation as a result from other medication that required discontinuation of that medication",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00821080",
+   "text": "Congenital QTc syndrome or 1st degree relative with unexplained sudden death under 40 years of age",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00821080",
+   "text": "QTc with Bazett's correction that is unmeasurable or 480 or greater msec on screening ECG",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00821080",
+   "text": "Any concomitant medication that may cause QTc prolongation, induce Torsades de Pointes or induce CYP3A4 function",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04951648",
+   "text": "7. Patients are receiving medications known to prolong QT interval or may cause tip torsion ventricular tachycardia, or are still in the washout period (relatively random phase), or need to be continued during the study period.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04951648",
+   "text": "1. Mean resting corrected QT interval (QTc) \\> 470 ms obtained from 3 electrocardiograms (ECGs), using the screening clinic's ECG machine and Fridericia's formula for QT interval correction (QTcF).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04951648",
+   "text": "3. Any factors that increase the risk of QTc prolongation or risk of arrhythmic events, such as heart failure or any concomitant medication known to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03096912",
+   "text": "On screening, inability to determine the QTcF interval on the ECG (i.e.: unreadable or not interpretable) or QTcF \\>450 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00960557",
+   "text": "9. Subjects who require concomitant medications which cause QTc prolongation.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07430202",
+   "text": "Patients with QTc prolongation \\> 470 ms according to Fridericia formula.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05565807",
+   "text": "5. 12-lead ECG QTcF\\>470msec;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04900311",
+   "text": "the level of major organ function must meet the following requirements: blood routine test: neutrophil (ANC) \u2265 1.5 \u00d7 109/L; platelet count (PLT) \u2265 90 \u00d7 109/L; hemoglobin (Hb) \u2265 90g/L; blood biochemistry test: total bilirubin (TBIL) \u2264 2.5 \u00d7 ULN (upper normal limit); alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \u2264 1.5 \u00d7 ULN; alkaline phosphatase \u2264 2.5 \u00d7 ULN; blood urea nitrogen (BUN) and creatinine (Cr) \u2264 1.5 \u00d7 ULN; echocardiography: LVEF ((Left Ventricular Ejection Fraction) \u2265 55%; 12 ECG: QT interval corrected by Fridericia method (QTcF) \\< 470 ms in women",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03825289",
+   "text": "Screening corrected QT interval by Fridericia (QTcF) \\> 500 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03205761",
+   "text": "7. Resting ECG with corrected QT interval (QTc) \\> 470 msec on 2 or more time points within a 24 hour period or family history of long QT syndrome.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04982900",
+   "text": "5\\. Patients who are receiving medications that are known to prolong the QTc interval or may cause torsade de pointes ventricular tachycardia, and who need to continue to receive these medications during the study period;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02928575",
+   "text": "Patient with prolonged of corrected QT interval of more than 450 msec in screening EKG will be excluded",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04404361",
+   "text": "14. QT corrected by the Fridericia method (QTcF) prolongation \\> 480 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05204628",
+   "text": "3. Non-vascular cardiac disease such as congestive heart failure (New York Heart Association Classification Class \u2265 II), second-degree or third-degree AV block (unless paced) or any AV block with PR \\>220 msec; or ongoing cardiac dysrhythmias of NCI CTCAE Grade \u22652, uncontrolled atrial fibrillation of any grade, bradycardia defined as \\<50 bpm (unless patient is otherwise healthy such as long-distance runners, etc.), machine-read Electrocardiogram (ECG) with QTc \\>470 msec, or congenital long QT syndrome;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05204628",
+   "text": "12. Baseline QTc\\>470ms ;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02034981",
+   "text": "Congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02034981",
+   "text": "Ongoing cardiac dysrhythmias of NCI CTCAE Grade \u22652, uncontrolled atrial fibrillation of any grade, or with QTcF interval \\>470 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07198087",
+   "text": "Have QT interval corrected according to Fridericia's formula (QTcF) \\>450 ms or deemed clinically abnormal by the investigator at Screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07415005",
+   "text": "11. Have normal QT interval on screening ECG evaluation, defined as QT interval corrected (Fridericia) (QTcF) of",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00773474",
+   "text": "No prolonged QTc interval \\> 450msec on pre-entry electrocardiogram obtained within 28 days prior to registration for protocol therapy.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07304011",
+   "text": "Patients with a baseline corrected QT interval by Fridericia's formula (QTcF) of \\> 480 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07304011",
+   "text": "Note: This criterion does not apply to patients with a bundle branch block (BBB); for participants with BBB, a cardiology consult is recommended to ensure that QTcF is not prolonged",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03069469",
+   "text": "6. QT interval corrected by Fridericia's formula (QTcF) \\>450 ms in males or \\>470 ms in females or history of long QT syndrome.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03069469",
+   "text": "5. QT interval corrected by Fridericia's formula (QTcF) \\>450 ms in males or \\>470 ms in females or history of long QT syndrome.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00501735",
+   "text": "1. Congenital long QT syndrome;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00501735",
+   "text": "2. QTc interval \\>480 msec (Bazett's correction);",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05984147",
+   "text": "19. QTc (Bazzett) interval \\>460 ms on ECG at screening and/or at Cycle 1 Day 1 pre-dose.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01131234",
+   "text": "Patients with corrected QT interval (QTc) prolongation (defined as QTc interval \\>= 450 msec in males and 470 msec in females, by Bazett correction) or other significant electrocardiogram (ECG) abnormalities (i.e. clinically significant arrhythmias requiring medication or conduction delays such as 2nd or 3rd degree atrioventricular blocks, etc) are ineligible",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01131234",
+   "text": "History of risk factors for QT interval prolongation, including, but not limited to family or personal history of long QT syndrome, history of torsades de pointes, recurrent syncope without known etiology or sudden unexpected death",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01131234",
+   "text": "The need for antiarrhythmics or other concomitant medications with known potential to prolong QT interval",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02050321",
+   "text": "Electrocardiogram with QTc \\<450 ms at baseline.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02050321",
+   "text": "Corrected QTc interval \\>450ms at baseline, history of congenital long QT syndrome, or known and uncorrectable electrolyte abnormalities.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05832892",
+   "text": "2. Electrocardiogram (ECG) indicating an QT interval (QTcF) of \\> 480 msec.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05636514",
+   "text": "13. Baseline Qt interval greater than 440 milliseconds (males) or 450 milliseconds (females)",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00867321",
+   "text": "QTc interval \u2264 500 msec on baseline EKG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04174352",
+   "text": "Have a heart-rate corrected QT interval (using Fridericia's formula) (QTcF) \u2265 470msec or other factors that increase the risk of QT prolongation or arrhythmic events (e.g., heart failure, chronic hypokalemia, family history of long QT interval syndrome).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04174352",
+   "text": "Are taking medications that are known to prolong the QT interval, unless they can be transferred to other medications \u2265 5 half-lives prior to dosing or unless the medications can be properly monitored during the study. If equivalent medication is not available, QTcF should be closely monitored.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06713564",
+   "text": "History, or presence in the ECG at Screening, of any clinically significant abnormalities including cardiac conduction abnormalities such as Fridericia's corrected QTc interval (QTcF) \\> 470 ms",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06692491",
+   "text": "5. QT interval (QTC) of 12 lead ECG is \u2265 450 ms in male and \u2265 470 MS in female;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06692491",
+   "text": "6. History of congenital long QT syndrome, congenital short QT syndrome, torsade de pointe or pre-excitation syndrome;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06313983",
+   "text": "13. Confirmed QTc prolongation (\u2265500ms) (heart rate corrected according to Bazett formula or Fridericia formula)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01427478",
+   "text": "Congestive cardiac failure\\> New York Heart Association (NYHA) Class II Myocardial infraction within 6 months prior to inclusion Unstable angina Severe cardiac arrythmia Uncontrolled hypertension while receiving appropriate medication (\u2265 160 mm Hg systolic and/or \u2265 90 mm Hg diastolic) Disorder of left ventricular function with ejection fraction \\< 50% Severe cerebrovascular accident within 6 months prior to inclusion History of severe thromboembolism within 6 months prior to inclusion Cardiovascular baseline QTcB \\>480 ms (Calculated with Bazett Formula) Bradycardia Electrolytic disorders",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00303862",
+   "text": "Mean QTc \u2264 470 msec (with Bazett's correction)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00303862",
+   "text": "No history of familial long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01594216",
+   "text": "A baseline corrected QT interval (QTc) \\> 470 ms.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07750353",
+   "text": "4. Uncontrolled major cardiovascular or cerebrovascular disease (NYHA Class III or IV heart failure, unstable angina, myocardial infarction, uncontrolled symptomatic arrhythmia, QTcF interval \\>480 ms, or other major cardiovascular or cerebrovascular disease within 6 months prior to enrollment",
+   "hand": "qtc_named"
+  }
+ ],
+ "test": [
+  {
+   "nct": "NCT00824343",
+   "text": "7. Subjects with QTc \\> 450 msec on 12 lead standard electrocardiogram (ECG)",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03525392",
+   "text": "Clinically significant abnormalities on electrocardiogram (ECG) at screening including corrected QT interval (Fridericia's formula) \\>450 msec for males or 470 msec for females at screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07421856",
+   "text": "1. QTc interval \\>470 ms (QTc interval corrected using the Fridericia formula);",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00674102",
+   "text": "13. Patients who take medicine that are known to prolong the QT interval",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00674102",
+   "text": "Patients with Long QT Syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00674102",
+   "text": "Patients with a Baseline 12-lead ECG QTc of \\> 450 msec in males or \\> 470 msec in females.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01674270",
+   "text": "Marked baseline prolongation of QT/QTcF interval (e.g. repeated demonstration of a QTcF interval \\>450 ms).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01674270",
+   "text": "History of risk factors for Torsade de Pointes ventricular arrhythmias (e.g. heart failure, hypokalemia, or family history of Long QT Syndrome).",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05912075",
+   "text": "Concurrent treatment with any medication that prolongs QT interval and may induce torsades de pointes and which cannot be discontinued at least 2 weeks before treatment with tolinapant (ASTX660)",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05912075",
+   "text": "Personal history of long QTc syndrome or ventricular arrhythmias including ventricular bigeminy",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05912075",
+   "text": "Screening 12-lead ECG with measurable QTc interval (according to either Fridericia's or Bazett's correction) of \u2265470 msec)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05225259",
+   "text": "Clinically significant active cardiovascular disease or history of myocardial infarction within 6 months prior to study treatment; ongoing cardiomyopathy; or current prolongation of the QT interval corrected for heart rate using Fridericia's formula (QTcF) interval greater than 470 milliseconds",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06556862",
+   "text": "The QT correction by the Fridericia formula (QTcF) is \\< 470 ms. INR \u2264 1.5 \u00d7 ULN, APTT \u2264 1.5 \u00d7 ULN.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02579824",
+   "text": "10. Subjects with prolongation of corrected QT interval by Fridericia's method (QTcF) at rest, where the mean QTcF interval is \\>450 milliseconds (ms) for males and \\> 470 ms for females based on electrocardiogram (ECG).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01171898",
+   "text": "7. QTc \\> 450 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01171898",
+   "text": "7. QTc \\> 450 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01171898",
+   "text": "6. QTc \\> 450 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05086315",
+   "text": "Average QTc (using the Fridericia correction calculation) greater than 470 millisecond (msec) at screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07763652",
+   "text": "3. QT interval prolongation, complete left bundle branch block, or third-degree atrioventricular block;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06525740",
+   "text": "Prolonged corrected QT interval (QTc) \\> 500ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05559645",
+   "text": "Mean resting corrected QT interval (QTcF) \\> 470 msec obtained from 3 electrocardiograms (ECGs);",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05559645",
+   "text": "Any factors that increase the risk of QTcF prolongation, such as heart failure, hypokalemia, congenital long QT syndrome, family history of long QT syndrome or unexplained sudden death under 40 years of age in first degree relatives or any concomitant medication known to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05271279",
+   "text": "Corrected QTc interval \\> 450 ms for male and\\> 470 ms for female, or risk factors for torsade de pointes ventricular tachycardia, such as clinically significant hypokalemia judged by the investigator, family history of long QT syndrome, or familial arrhythmia history (such as pre-excitation syndrome);",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07460986",
+   "text": "QT Interval Corrected by Fridericia's formula (QTcF) prolongation to \\> 470 ms based on average of the screening triplicate 12-lead ECG.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07460986",
+   "text": "Congenital long QT syndrome, family history of long QT syndrome, or unexplained sudden death under 40 years of age in first-degree relatives.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07818486",
+   "text": "3. Prolonged QTc interval, complete left bundle branch block, third-degree atrioventricular block, or frequent and uncontrolled arrhythmias;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07511504",
+   "text": "Corrected QT interval calculated by the Fridericia formula (QTcF) \\> 470 ms per electrocardiogram (ECG) within 14 days before first dose of study treatment. Participants with a history of additional risk factors for torsades de pointes (e.g., long QT syndrome) are also excluded \\[add reference for Fridericia formula\\].",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07511504",
+   "text": "Note: Triplicate ECG evaluations will be performed and the average of these 3 consecutive results for QTcF will be used to determine eligibility",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01892371",
+   "text": "Known family history of congenital long QT syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT06557096",
+   "text": "1. The average value of the corrected QT interval (QTcF) derived from three electrocardiograms (ECG) at rest using the Fridericia formula is \\> 470 msec;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06557096",
+   "text": "3. There are any factors that increase the risk of QTc prolongation or arrhythmic events, such as heart failure, hypokalemia, congenital long QT syndrome, family history of long QT syndrome, or any concomitant medication of unexplained sudden death in direct relatives under 40 years old or prolonged QT interval;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05597527",
+   "text": "11. There are clinical cardiac symptoms or diseases that are not well controlled, such as: (1) NYHA level 2 or above cardiac insufficiency (2) unstable angina pectoris (3) acute myocardial infarction within one year (4) clinically significant supraventricular or ventricular arrhythmia requiring treatment or intervention (5) QTc\\>470ms;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07110103",
+   "text": "Average calibrated QTcF \\> 470 msec of 3 resting ECGs during the screening period;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07110103",
+   "text": "Subjects with any factors that may cause QT prolongation or increased risk of arrhythmic events (e.g., heart failure, hypokalemia, congenital long QT syndrome or a first-degree relative with long QT syndrome or a family history of unexplained sudden death under the age of 40, or any concomitant medication known to cause QT prolongation);",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00820170",
+   "text": "Patient agrees to discontinue QT-prolonging agents strongly associated with Torsades de Pointes including: (patients must discontinue drug \u2265 7 days prior to starting dasatinib) such as:",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00820170",
+   "text": "prolonged QTc \\>480 msec (Fridericia correction)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00820170",
+   "text": "Patients with any cardiopulmonary symptoms of unknown cause (e.g. shortness of breath, chest pain, etc.) should be evaluated by a baseline echocardiogram with or without stress test as needed in addition to electrocardiogram (EKG) to rule out QTc prolongation. The patient may be referred to a cardiologist at the discretion of the principal investigator. Patients with underlying cardiopulmonary dysfunction should be excluded from the study.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07380646",
+   "text": "Screening QTcF interval \\< 450 ms Resting heart rate 50-90 beats per minute (determined by ECG)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07380646",
+   "text": "Long QT syndrome, family history of idiopathic sudden death or congenital long QT syndrome, or presence of any of the following risk factors: risk factors for torsades de pointes including uncorrected hypokalemia or hypomagnesemia, history of heart failure, or history of clinically significant/symptomatic bradycardia. Concurrent use of medications known to prolong the QT interval and/or known to cause TdP that cannot be discontinued or switched to a safe alternative (e.g., within 5 half-lives or 7 days before starting trial treatment). Inability to determine QTcF interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05830084",
+   "text": "6. A clinically significant ECG abnormality, including a marked prolonged QTcF interval (eg, a repeated demonstration of a QTcF interval \\>480 msec) Clinically significant, uncontrolled heart disease (including history of any cardiac arrhythmias, e.g., ventricular, supraventricular, nodal arrhythmias, or conduction abnormality, unstable angina, active coronary artery disease and myocardial infarction within 6 months before randomization.) Uncontrolled hypertension (systolic pressure \\>150 mmHg or diastolic pressure \\> 90 mmHg on repeated measurement) despite optimal medical management",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03726736",
+   "text": "12. Suffering from severe cardiovascular disease: myocardial ischemia or myocardial infarction above grade II, poorly controlled arrhythmias (including men with QTc interval \u2265 450 ms, women \u2265 470 ms); according to NYHA criteria, grades III to IV Insufficient function, or cardiac color Doppler ultrasound examination indicates left ventricular ejection fraction (LVEF) \\<50%;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07579221",
+   "text": "Patients with an average QTc (using Fridericia correction) \\>470 msec are excluded.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03177187",
+   "text": "QT interval \\> 470 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03177187",
+   "text": "Factors predisposing to QT prolongation including heart failure, hypokalemia, congenital long QT syndrome, family history of prolonged QT syndrome, unexplained sudden death (under 40) and concomitant medications known to prolong QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03450109",
+   "text": "15. Patients with an ECG at Screening of with a QTc \\>450 ms or have a family history of prolonged QT syndrome;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07684599",
+   "text": "Has Corrected QT interval (QTc) \\>470 milliseconds (msec).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07677579",
+   "text": "Corrected QT interval calculated by the Fridericia formula (QTcF) \\> 480 ms within 14 days per electrocardiogram (ECG) before first dose of study treatment",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05349643",
+   "text": "10. A screening Fridericia-corrected QT interval (QTcF) \u2265 470 ms",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00276159",
+   "text": "Drugs known to induce QT interval prolongation and/or induce Torsades De Pointes unless best available drug required to treat life-threatening conditions",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00276159",
+   "text": "Congenital long QT syndrome or abnormal baseline QTc interval (\\> 450 msec in males and \\> 470 msec in females) after Bazett's correction (QTc msec = QT msec / square root of the RR interval in seconds) on screening electrocardiogram (ECG).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01253707",
+   "text": "A baseline ECG QTc \\> 470 ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01653912",
+   "text": "QTcF interval \u2265 470 msecs",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT00350727",
+   "text": "QTc prolongation defined as a corrected QT (QTc) interval greater than or equal to 470 milliseconds.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03623854",
+   "text": "Concomitant use of medications associated with a high incidence of QT prolongation will require clearance by medical monitor.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03623854",
+   "text": "Corrected QT (QTc) prolongation \\> 480 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05020457",
+   "text": "5. Prolonged QT interval (QTc \\> 450 msec in men or 470 msec in women), complete left bundle branch block, and Degree III atrioventricular block;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04322383",
+   "text": "Triplicate average baseline QTcF interval \\>= 480 ms.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04907851",
+   "text": "Mean resting corrected QTcF \\>470 ms, obtained from triplicate ECGs performed at screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06995677",
+   "text": "History of prolonged QT syndrome or baseline heart rate-corrected QT interval using Fridericia formula (QTcF) interval \\>470 ms",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05658640",
+   "text": "Absence of QTcF prolongation (QTc prolongation is defined as \\>450 msec on baseline ECG, using the Fridericia correction), or other clinically significant ventricular or atrial arrhythmia.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05658640",
+   "text": "See Section 7 and Appendix III for details. Drugs inducing QTc changes (prolongation of the QT interval or inducing Torsade de Points) are not permitted.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02813135",
+   "text": "Absence of QTc prolongation (QTc \\> 450 msec on baseline ECG, using the Fridericia correction \\[QTcF formula\\]) or other clinically significant ventricular or atrial arrhythmia.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02813135",
+   "text": "11. Currently taking medications with a known risk of prolonging the QT interval or inducing Torsades de Pointes (Refer to Appendix 8).",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05384015",
+   "text": "17\\. Has a prolongation of QTc interval (calculated using Fridericia's formula) of \\>480 msec.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07069270",
+   "text": "2\\. The following heart disorders exist: (1) According to NYHA cardiac function classification, (1) Grade III-IV cardiac function; (2) Unstable angina pectoris or acute ischemia indicated by electrocardiogram or myocardial infarction occurred within one year; (3) Clinically significant supraventricular or ventricular arrhythmias and other conduction system abnormalities (including QTc interval \u2265 450ms in men and \u2265470ms in women); (4) Clinically significant pericardial and myocardial diseases.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07486713",
+   "text": "Marked baseline prolongation of QT/QTc interval (e.g., repeated demonstration of a QTc interval \\> 480 milliseconds \\[msec\\]) (Common Terminology Criteria for Adverse Events \\[CTCAE\\] Grade 1) using Fridericia's QT correction formula.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07814339",
+   "text": "6. Cardiac risk, NYHA class III/IV heart failure, unstable angina, recent MI (\\< 6 months), clinically significant arrhythmia, Concomitant use of QT-prolonging medications that cannot be discontinued, or history of torsades de pointes",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01383733",
+   "text": "Cardiovascular illness: CVA or MI \\< 6 months prior to study, CHF \\> NYHA Class 2, QTcF \\>480 msec.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01781026",
+   "text": "History or presence of clinically significant ventricular or atrial dysrhythmias \u2265 Grade 2 (NCI CTCAE, v4.0), Corrected QT (QTc) interval \\>450 ms at baseline or history of congenital long QT syndrome",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06806982",
+   "text": "Baseline prolongation of QT interval corrected for heart rate using Fridericia's method (QTcF) of \\> 470 msec for females or \\> 450 msec for males determined (by the average of 3 readings on triplicate 12-lead ECG) or history of long QTc syndrome (congenital or otherwise) or Torsade de Pointes.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05425004",
+   "text": "9. History of congenital QT syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT05425004",
+   "text": "10. Corrected QT interval calculated by the Fridericia formula (QTcF) \\> 500 ms within 14 days of study registration. If initial QTcF is \\> 500 ms, two additional EKGs separated by at least 3 minutes should be performed, and if average of these consecutive results is QTcF is \u2264 500 ms, patient is eligible.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01062425",
+   "text": "Mean QTc \\>500 msec (with Bazett's correction) in screening electrocardiogram or history of familial long QT syndrome or other significant ECG abnormality noted within 14 days of treatment",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03412799",
+   "text": "QTc interval \u2264 470 msec at Baseline.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01173523",
+   "text": "Baseline QTc \\> 470 msec or previous history of QT prolongation while taking other medications.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04641754",
+   "text": "4. Two consecutive corrected QT interval (QTc) \\> 480 ms through ECG examination during screening, patients with NCI-CTCAE v4.03 Grade \u22652 arrhythmia, Grade \u22652 heart failure, atrial fibrillation and ventricular fibrillation of any grade, or clinically significant supraventricular or ventricular arrhythmia requiring treatment or intervention.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04641754",
+   "text": "5. Concomitant use of medications that may cause QTc prolongation or induce Torsades de pointes within 14 days prior to the first dose of the investigational drug or during treatment.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01392976",
+   "text": "Clinically significant abnormal 12-lead ECG or QTcF\\>450msec (males) or \\>470 msec (females), PR\\>240 msec, or a QRS\\>110msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01392976",
+   "text": "Family history of long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01392976",
+   "text": "Treatment with any medication known to produce QT prolongation",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02936323",
+   "text": "Cardiac criteria such as unstable angina, myocardial infarction within 6 months of screening, NY Heart Association Class 1 or 2 heart failure, QTc greater than 470 msec, congenital long Qt syndrome, symptomatic orthostatic hypotension within 6 months of screening, uncontrolled hypertension, or clinically important abnormalities in heart rhythm, conduction, morphology of resting ECG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02015117",
+   "text": "A QT interval corrected for heart rate using the Bazett's formula QTcB \\>= 480 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02281279",
+   "text": "Prolongation of corrected QT interval of \\> 480 ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02281279",
+   "text": "Receiving any medications that prolong the corrected QT (QTc) and have a known risk for Torsades de pointes; note: providers should use caution with drugs with possible increased risk for Torsades de pointes; patient will be eligible if they can be taken off these medications prior to initiation of therapy and no less than 4 half-life of the medication",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03984097",
+   "text": "11. A 12-lead electrocardiogram (ECG) showing a QT interval corrected by Frederica's formula (QTcF) \\>470 milliseconds. If a machine reading is above this value, the ECG should be reviewed by a qualified reader and confirmed on a subsequent ECG.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01184326",
+   "text": "Prolongation of corrected QT interval \\> 480msecs",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05275504",
+   "text": "4. Significant cardiovascular disease such as uncontrolled or symptomatic arrhythmias, congestive heart failure, or myocardial infarction within 6 months of screening, or significant screening ECG abnormalities including left bundle branch block, 2nd degree AV block type II, 3rd degree block, bradycardia, and corrected QT interval using Fridericia's Formula (QTcF) \\> 470 msec, or any Class 3 or 4 cardiac disease as defined by the New York Heart Association Functional Classification",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05275504",
+   "text": "Medications with known risk to cause QT prolongation or Torsades de pointes",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07667400",
+   "text": "Baseline QTcF \\>= 470 ms",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03007992",
+   "text": "Clinically significant cardiac disease or impaired cardiac function (such as: congestive heart failure requiring treatment (NYHA \u2265 II); eft ventricular ejection fraction (LVEF) \\< 50%; significant cardiac arrhythmia; atrial fibrillation; conduction abnormality such as congenital long QT syndrome or high grade/complete atrioventricular (AV)-blockage; acute coronary syndrome including myocardial infarction, unstable angina pectoris, coronary artery bypass graft, coronary angioplasty or stenting, if \\< 3 months prior to registration; QTcF \\> 480 msec at screening)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03184090",
+   "text": "QTc \\>480 msec on basal assessments, personal history of long or short QT syndrome, Brugada syndrome or known history of QTc prolongation, or Torsade de Pointes (TdP).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03184090",
+   "text": "Uncontrolled electrolyte disorders that can compound the effects of a QTc-prolonging drug (i.e., hypocalcemia, hypokalemia, or hypomagnesemia).",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00661544",
+   "text": "10. Corrected QT interval less than 500 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT00661544",
+   "text": "1. Corrected QT interval greater than 500 msec",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02444819",
+   "text": "ECG finding of QTcF \\> 450 msec at rest",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04402541",
+   "text": "9. Persistent (3 consecutive ECGs performed \u22655 minutes apart) prolongation of the corrected QT interval by Fredericia's method (QTcF) to \\> 480 msec",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04928677",
+   "text": "Patients with a baseline QTc \\> 480. (as measured using Bazett formula; Refer to Bazett, Heart, 1920).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07938021",
+   "text": "6. Cerebrovascular accident, myocardial infarction, unstable angina, or uncontrolled arrhythmia (including QTc \u2265470 ms, calculated using Fridericia's formula) within 6 months before the first dose.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06778187",
+   "text": "8. Known history of long QT syndrome (LQTS) or corrected QT interval by Fridericia formula (QTcF) \u2265 480 ms",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04661020",
+   "text": "2. Electrocardiogram shows prolonged QT interval, severe heart diseases such as severe arrhythmia in the past;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT00413166",
+   "text": "2. Corrected QT (QTC) interval must not be greater than 480 milliseconds.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05855811",
+   "text": "Corrected QT interval (QTc) \\<450msec (or QTc \\<480msec for participants with bundle branch block).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06277154",
+   "text": "13. Severe cardiovascular disease, such as: (1) complete left bundle branch block or III atrioventricular block; (2) history of myocardial infarction, angioplasty, coronary artery bypass graft; (3) prolonged QT/QTc interval at baseline (male\\>450ms, female \\>480ms); (4) LVEF\u226450%; (5) heart failure of NYHA class 2 or higher; (6) poorly controlled hypertension (BP\u2265150/95 mmHg, despite optimal medical treatment); (7) cardiomyopathy or severe arrhythmia and may have impact on the study based on investigator's judgement.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05950464",
+   "text": "Patients with corrected QT (QTc) over 450msec that does not correct with correction of electrolyte abnormalities or family history of long QT syndrome.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07548177",
+   "text": "5. Fridericia-corrected QT interval (QTcF) \\> 450 milliseconds (msec) for men and \\> 470 msec for women (if QTc is abnormal, it can be continuously measured three times with an interval of more than 2 minutes, and the average value is taken);",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07548177",
+   "text": "6. History or family history of congenital long QT syndrome. 7) A history of deep vein thrombosis, pulmonary embolism or any other serious thromboembolic event within 3 months prior to randomization (implantable venous access ports or catheter-related thrombosis, or superficial venous thrombosis are not considered \"serious\" thromboembolic events);",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03202628",
+   "text": "Corrected QT (QTc) \\> 470 milliseconds (msec) on a 12-lead ECG obtained during the screening period; Note: If a machine reading is above this value, the ECG should be reviewed by a qualified reader and confirmed on a subsequent ECG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03654768",
+   "text": "If clinically indicated, patients must have corrected Fridericia's correction formula (QTcF) interval \\< 500 ms (by Fridericia calculation) on a 12-lead electrocardiography (EKG) within 7 days prior to randomization",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05840835",
+   "text": "Patients with a history of and/or risk factors for ischemic heart disease, congestive heart failure, symptomatic bradycardia, atrioventricular (AV) block of second degree or higher grade, prolonged QTcF interval (\\>450 msec in men and \\>470 msec in women and additional risk factors for QT prolongation (e.g. hyperthyroidism, electrolyte imbalance). (Pacemaker is not prohibited).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07136545",
+   "text": "e) History or presence of an abnormal ECG that, in the Investigator's opinion, is clinically meaningful (including QT interval corrected for heart rate using Fridericia's correction \\[QTcF\\] \\>470 msec at Screening, pacemaker installation, or previous diagnosis of congenital long QT syndrome).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06150040",
+   "text": "QTc (corrected QT interval) \u2264470ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT05188664",
+   "text": "5. Cardiac function: Left ventricular ejection fraction (LVEF) \u2265 50%; QT interval (QTcF) \u2264 480 ms.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07415863",
+   "text": "5. A prolonged corrected mean QT interval (QTcF) using the Fredericia formula of \\>470 milliseconds (ms) on three 12-lead electrocardiogram (ECG) assessments, for both male and female participants.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07415863",
+   "text": "6. Inability or unwillingness to discontinue concomitant medications known to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01485848",
+   "text": "Baseline QTc exceeding 450 msec (by Bazett's formula) and/or patients receiving class 1A or class III antiarrythmic agents.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03696355",
+   "text": "Subjects must not have congenital long QT syndrome and QTc \\< 500 ms.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01261429",
+   "text": "Congenital long QT prolongation",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01261429",
+   "text": "QTc interval \u2265 450 msec on screening ECG",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01261429",
+   "text": "Patient with family history of long QT syndrome, of unexplained syncope or of unexplained sudden death",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01261429",
+   "text": "Concomitant treatment with anti-arrhythmic drug (e. g. amiodarone, sotalol, disopyramide, quinidine, procainamide) or medication that prolongs the QT interval (e.g. chloroquine, chlorpromazine, domperidone, droperidol, halofantrine, haloperidol, methadone, pentamidine, pimozide, thioridazine)",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT04589754",
+   "text": "2. Patients with myocardial ischemia or myocardial infarction of grade I or above, arrhythmia (including QTc \u2265 480ms) and congestive heart failure (NYHA) grade \u2265 2;",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01175109",
+   "text": "1. Inability to monitor the QT/QTc interval on ECG",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01175109",
+   "text": "2. Long QT syndrome or a known family history of long QT syndrome.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01175109",
+   "text": "4. QTc \\> 450 msec on baseline ECG (using the QTcF formula). If QTcF \\>450 msec and electrolytes are not within normal ranges, electrolytes should be corrected and then the patient re-screened for QTc",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04731675",
+   "text": "10. A screening Fridericia-corrected QT interval (QTcF) \u2265 450 ms (men) or \u2265 470 ms (women)",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05978102",
+   "text": "7. 12-lead electrocardiogram QTcF\uff08The QT interval values were corrected for heart rate using Fridericia's formula\uff09 \\> 470 msec;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07550855",
+   "text": "14. Receipt of medications known to prolong the QT/QTc interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03853707",
+   "text": "Congenital long QT syndrome or screening QT interval corrected using Fridericia's formula (QTcF) \\> 480 milliseconds",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT05141149",
+   "text": "ANC \u2265 1.5 \u00d7 10\\^9 /L; Haemoglobin \u2265 9 g/dL; Platelets \u2265 100 \u00d7 10\\^9 /L; Total bilirubin \u2264 2 \u00d7 ULN (\u2264 3 x ULN for patients with biliary stenting and patients with Gilbert's syndrome); AST and ALT \\< 3 x ULN (\u2264 5 x ULN for patients with hepatic metastases); Serum creatinine OR creatinine clearance (as determined by the Cockcroft Gault formula) OR eGFR based on MDRD \u2264 1.5 x ULN OR \u2265 50 mL/min OR \u2265 50 mL/min/1.73 m\\^2; LVEF \u2265 50% by ECHO or MUGA; QTc \u2264 470 ms",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02380677",
+   "text": "2. Prolongation of QT/QTc interval",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03135769",
+   "text": "Resting ECG with QTc \\> 470msec on 2 or more time points within a 24 hour period or family history of long QT syndrome.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02824094",
+   "text": "Ongoing cardiac dysrhythmias of CTCAE Grade 2, uncontrolled atrial fibrillation of any grade, or QTc more than 480 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01900028",
+   "text": "21. Mean QTc with Fridericia's correction (QTcF) greater than 470 ms in screening ECG or history of familial long QT syndrome:",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01900028",
+   "text": "A marked baseline prolongation of QT/QTc interval (eg, repeated demonstration of a QTc interval greater than 470 ms).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT01900028",
+   "text": "A history of additional risk factors for Torsade de pointes (eg, heart failure, hypokalaemia, family history of long QT syndrome).",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01900028",
+   "text": "22. The use of concomitant medications that prolong the QT/QTc interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07303660",
+   "text": "12. Patients with QTcF \\> 470 msec that cannot be corrected with electrolyte replacement, hydration, or medication modifications. This does not apply to patients with a pacemaker as measurement of QTc is not accurate under such conditions and bears no risk to patients since they are being medically paced by their device.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07303660",
+   "text": "12. Patients with QTcF \\> 470 msec that cannot be corrected with electrolyte replacement, hydration, or medication modifications. This does not apply to patients with a pacemaker as measurement of QTc is not accurate under such conditions and bears no risk to patients since they are being medically paced by their device.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01064310",
+   "text": "Corrected QT interval (QTc) \\>480 msecs using Bazett's formula",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04853342",
+   "text": "Mean resting corrected QT interval (QTc) \\>470 msec, obtained from 3 ECGs, using the screening clinic ECG Machine-derived QTc value.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04853342",
+   "text": "Any factors that increase the risk of QTc prolongation or risk of arrhythmic events, or unexplained sudden death under 40 years of age in first-degree relatives or any concomitant medication known to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02307474",
+   "text": "Corrected QT interval (QTc) \\> 480 msecs (record QTc correction method)",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT07592910",
+   "text": "Clinically significant cardiovascular disease within the past 6 months (e.g., heart attack, unstable angina, stroke, heart failure NYHA Class III/IV, pulmonary embolism, significant arrhythmias), cardiac pacemaker, or QTcF greater than 480 msec on screening ECG",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07597629",
+   "text": "8. Baseline average QTcF \\> 450 ms (calculated using Fridericia formula), or history or family history of long QT syndrome;",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06953882",
+   "text": "14. Standard 12-lead ECG values assessed as: QTcF interval (using Fridericia's correction) at screening \\< 450 msec. Resting heart rate 50-90 beats per minute (determined from the ECG).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06953882",
+   "text": "3. Long QT syndrome or family history of idiopathic sudden death or congenital long QT syndrome, or any of the following:",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03534180",
+   "text": "Congenital long QT syndrome",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03534180",
+   "text": "QTc (corrected QT interval on electrocardiogram \\[ECG\\]) interval \\> 480 milliseconds",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06304974",
+   "text": "5. Prolonged QT interval, complete left bundle branch block, III degree atrioventricular block, frequent and uncontrollable arrhythmia;",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07151391",
+   "text": "QTc prolongation defined as a QTcF \\> 500 ms.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT07151391",
+   "text": "Known congenital long QT.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03829319",
+   "text": "Has a prolongation of QTc interval (calculated using Fridericia's formula) of \\>480 msecl.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT01524926",
+   "text": "QTc interval \\<470 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT02117167",
+   "text": "Any factors increasing the risk of QTc prolongation or arrhythmic events",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02117167",
+   "text": "Mean resting corrected QT interval (QTc) \\>480msec (or QTcF \\>450 msec) obtained from 3 consecutive ECGs",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT02117167",
+   "text": "Patients using non-substitutable drugs, that are known to prolong QT interval or induce Torsades de Pointes, when they are supposed to be treated with vandetanib, AZD5363 or AZD8931",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT02117167",
+   "text": "Mean resting QT interval corrected for heart rate (QTc) \u2265470 ms calculated from 3 consecutive ECGs using Bazett's Correction",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT06946745",
+   "text": "QTc interval (corrected by Fridericia's formula) \u2265480 ms.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04502095",
+   "text": "Patients with a history of QT prolongation or taking other drugs that prolong corrected QTc (QTc) should be excluded",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT07103018",
+   "text": "1. QT interval corrected by Fridericia's formula \\>470 msec at screening.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04929652",
+   "text": "1. Mean resting corrected QT interval (QTc) \\> 470 ms obtained from 3 electrocardiograms (ECGs), using the screening clinic's ECG machine and Fridericia's formula for QT interval correction (QTcF).",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04929652",
+   "text": "3. Any factors that increase the risk of QTc prolongation or risk of arrhythmic events, such as heart failure, hypokalemia, congenital long QT syndrome, family history of long QT syndrome, or unexplained sudden death under 40 years of age in first degree relatives or any concomitant medication known to prolong the QT interval.",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT01642017",
+   "text": "7. Corrected QT interval (QTc) \\> 480 msecs using Bazett's formula",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT03318016",
+   "text": "3. Significant uncontrolled cardiac arrhythmias, including ventricular arrhythmias, congenital long QT syndrome, symptomatic atrial fibrillation, symptomatic bradycardia, right bundle branch block plus left anterior hemiblock or bifasicular block",
+   "hand": "other"
+  },
+  {
+   "nct": "NCT03318016",
+   "text": "4. QTc \\>500 ms, uncorrectable by managing electrolytes and medications, using the QTcF formula in Appendix D.",
+   "hand": "qtc_named"
+  },
+  {
+   "nct": "NCT04023669",
+   "text": "Participants with any history of QTc prolongation (i.e. QTc interval of \\> 480 msec).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT04023669",
+   "text": "Prior history of QTc prolongation or QTc interval of \\> 480 msec.",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT03383237",
+   "text": "1. uncontrollable hypertension (systolic BP \u2265140 mmHg or diastolic BP \u226590 mmHg, despite optimal medical therapy), grade II The above myocardial ischemia or myocardial infarction, poor control of arrhythmia (including QTc interval male \u2265 450 ms, female \u2265 470 ms).",
+   "hand": "qtc_unnamed"
+  },
+  {
+   "nct": "NCT06244992",
+   "text": "2. Significant abnormalities on the screening of ECG, including corrected QT interval (QTc interval) \\&gt; 470 msec (average of triplicate measurements, corrected for heart rate using Fridericia's formula), second degree (Mobitz type II) or third degree atrioventricular (AV) block, or other clinically significant (in the Investigator's opinion) arrhythmia.",
+   "hand": "qtc_named"
+  }
+ ]
+}

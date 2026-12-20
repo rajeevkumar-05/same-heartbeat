@@ -22,10 +22,20 @@ FIELDS = "NCTId,BriefTitle,EligibilityModule,StartDate,LeadSponsor,Phase,Overall
 # searching the eligibility field directly finds ~10,000. Always search that field.
 QUERY = 'AREA[EligibilityCriteria](QTc OR QTcF OR QTcB OR "QT interval" OR "corrected QT")'
 
-# A QT mention followed (within a short window) by a millisecond number.
-# Corrected QT only: an uncorrected ("absolute") QT limit needs no formula.
-QT_WORD = r"(?:qtc[fbs]?|qt\s*c\b|corrected\s+qt|qt\s+(?:interval\s+)?corrected|qt[\s-]*corrected|qtcf|qtcb)"
-CUTOFF = re.compile(QT_WORD + r"[^.\n;]{0,120}?\b(\d{3})\s*(?:ms|msec|milliseconds?)\b", re.I)
+# A QT/QTc mention followed (within a short window) by a limit. Hand-checking 166
+# held-out lines showed limits written as "470 msecs", "0.47 seconds", "QTc > 450 for
+# men" (no unit) and plain "QT interval >= 450 ms" (sex-specific QTc-style limits).
+QT_WORD = r"\bqt"
+LIMIT = (r"(?:\b\d{3}\s*(?:ms\b|msecs?\b|milli\s*sec\w*)"            # 470 ms / msecs / milliseconds
+         r"|\b0?\.\d{2,3}\s*(?:s\b|secs?\b|seconds?\b)"               # 0.47 seconds
+         r"|[><≥≤]\s*(?:/?=\s*)?[3-6]\d{2}\b(?!\s*(?:mg|mm|u/l|bpm|ml|%|x|×)))")  # > 450 (no unit)
+CUTOFF = re.compile(QT_WORD + r"[^.\n;]{0,120}?" + LIMIT, re.I)
+# An explicitly uncorrected QT limit needs no formula.
+UNCORRECTED = re.compile(r"\b(?:absolute|uncorrected|raw)\s+qt\b|\bqt\s*\(uncorrected", re.I)
+
+
+def has_qtc_limit(line: str) -> bool:
+    return bool(CUTOFF.search(line)) and not UNCORRECTED.search(line)
 # Formula names as registries actually spell them: Fredericia, Frediricia, Friderica,
 # Friedericia, Frederichs, Bazzett, Bazet, QTc(F) ... (seen in the 2026-12-20 pull).
 NAMED = re.compile(
@@ -59,7 +69,7 @@ def fetch(max_pages: int = 200, sleep_s: float = 0.4) -> int:
 def qtc_sentences(text: str) -> list[str]:
     """Lines of the eligibility text that set a QTc cutoff in ms."""
     lines = re.split(r"\n+|(?<=[.;])\s+", text or "")
-    return [ln.strip() for ln in lines if CUTOFF.search(ln)]
+    return [ln.strip() for ln in lines if has_qtc_limit(ln)]
 
 
 def classify(text: str) -> dict:

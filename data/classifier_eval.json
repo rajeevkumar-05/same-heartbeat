@@ -1,0 +1,168 @@
+{
+ "n_train_lines": 13755,
+ "note": "dev = hand-labelled set the rules were tuned on (optimistic); test = fresh held-out trials, never seen while tuning (headline).",
+ "dev": {
+  "n_lines": 166,
+  "rules": {
+   "accuracy": 0.988,
+   "per_class_f1": {
+    "qtc_named": 0.982,
+    "qtc_unnamed": 0.991,
+    "other": 0.99
+   },
+   "confusion(rows=gold)": [
+    [
+     55,
+     1,
+     1
+    ],
+    [
+     0,
+     57,
+     0
+    ],
+    [
+     0,
+     0,
+     52
+    ]
+   ]
+  },
+  "ml": {
+   "accuracy": 0.964,
+   "per_class_f1": {
+    "qtc_named": 0.947,
+    "qtc_unnamed": 0.974,
+    "other": 0.971
+   },
+   "confusion(rows=gold)": [
+    [
+     54,
+     2,
+     1
+    ],
+    [
+     1,
+     56,
+     0
+    ],
+    [
+     2,
+     0,
+     50
+    ]
+   ]
+  },
+  "disagreements": [
+   {
+    "text": "Pts who have following cardiac conditions: uncontrolled angina or myocardial infarction within past 6 months; diagnosed or suspected congenital long QT syndrome; Any history of clinically significant ",
+    "hand": "other",
+    "rules": "other",
+    "ml": "qtc_named"
+   },
+   {
+    "text": "Cisapride, bepridil, droperidol, methadone, arsenic, chloroquine, domperidone, halofantrine, levomethadyl, pentamidine, sparfloxacin, lidoflazine Should the Investigator believe that beginning therapy",
+    "hand": "qtc_named",
+    "rules": "qtc_named",
+    "ml": "other"
+   },
+   {
+    "text": "Myocardial infarction within 6 months of enrolment date Uncontrolled angina or congestive heart failure within 3 months of enrolment date Left ventricular ejection fraction (LVEF) \\< 40% Significant c",
+    "hand": "qtc_named",
+    "rules": "qtc_unnamed",
+    "ml": "qtc_unnamed"
+   },
+   {
+    "text": "Patient must not have resting electrocardiogram (ECG) indicating uncontrolled, potentially reversible cardiac conditions, as judged by the investigator (e.g. unstable ischemia, uncontrolled symptomati",
+    "hand": "qtc_unnamed",
+    "rules": "qtc_unnamed",
+    "ml": "qtc_named"
+   },
+   {
+    "text": "QTc with Bazett's correction that is unmeasurable or 480 or greater msec on screening ECG",
+    "hand": "qtc_named",
+    "rules": "other",
+    "ml": "qtc_named"
+   },
+   {
+    "text": "11. Have normal QT interval on screening ECG evaluation, defined as QT interval corrected (Fridericia) (QTcF) of",
+    "hand": "other",
+    "rules": "other",
+    "ml": "qtc_named"
+   },
+   {
+    "text": "Patients with corrected QT interval (QTc) prolongation (defined as QTc interval \\>= 450 msec in males and 470 msec in females, by Bazett correction) or other significant electrocardiogram (ECG) abnorm",
+    "hand": "qtc_named",
+    "rules": "qtc_named",
+    "ml": "qtc_unnamed"
+   }
+  ]
+ },
+ "test": {
+  "n_lines": 169,
+  "rules": {
+   "accuracy": 0.994,
+   "per_class_f1": {
+    "qtc_named": 0.993,
+    "qtc_unnamed": 1.0,
+    "other": 0.99
+   },
+   "confusion(rows=gold)": [
+    [
+     70,
+     0,
+     1
+    ],
+    [
+     0,
+     47,
+     0
+    ],
+    [
+     0,
+     0,
+     51
+    ]
+   ]
+  },
+  "ml": {
+   "accuracy": 0.994,
+   "per_class_f1": {
+    "qtc_named": 0.993,
+    "qtc_unnamed": 0.989,
+    "other": 1.0
+   },
+   "confusion(rows=gold)": [
+    [
+     71,
+     0,
+     0
+    ],
+    [
+     1,
+     46,
+     0
+    ],
+    [
+     0,
+     0,
+     51
+    ]
+   ]
+  },
+  "disagreements": [
+   {
+    "text": "ANC \u2265 1.5 \u00d7 10\\^9 /L; Haemoglobin \u2265 9 g/dL; Platelets \u2265 100 \u00d7 10\\^9 /L; Total bilirubin \u2264 2 \u00d7 ULN (\u2264 3 x ULN for patients with biliary stenting and patients with Gilbert's syndrome); AST and ALT \\< 3 ",
+    "hand": "qtc_unnamed",
+    "rules": "qtc_unnamed",
+    "ml": "qtc_named"
+   },
+   {
+    "text": "2. Significant abnormalities on the screening of ECG, including corrected QT interval (QTc interval) \\&gt; 470 msec (average of triplicate measurements, corrected for heart rate using Fridericia's for",
+    "hand": "qtc_named",
+    "rules": "other",
+    "ml": "qtc_named"
+   }
+  ]
+ }
+}
