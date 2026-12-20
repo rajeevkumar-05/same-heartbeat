@@ -86,7 +86,7 @@ Registry results change as ClinicalTrials.gov is updated.
   Checked against GE 12SL's own QTc values: Fridericia within 2 ms on 99.99% of ECGs.
 - `sameheartbeat/registry.py`: finds QT/QTc limits in eligibility text (handles "msecs", "0.47 seconds", missing
   units, and misspellings such as "Fredericia", "Frediricia", "Bazzett").
-- `sameheartbeat/classifier.py`: character and word n-gram TF-IDF + logistic regression, trained on 13,924 lines.
+- `sameheartbeat/classifier.py`: character and word n-gram TF-IDF + logistic regression, trained on 13,755 lines.
   Rules were tuned on a separate dev set (`data/hand_labels.json` → `dev`); the `test` set comes from 120 trials never
   looked at while tuning. Labels were made by the builders; spot-checks are welcome.
 - `sameheartbeat/checker.py`, `sameheartbeat/screening.py`: the trial and screening-log checks, with input validation.
