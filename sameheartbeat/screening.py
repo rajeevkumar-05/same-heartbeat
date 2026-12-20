@@ -5,6 +5,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
+from . import formulas as F
+
 REQUIRED = ("id", "sex", "qt_ms", "heart_rate")
 MAX_ROWS = 5000
 QT_RANGE = (200, 800)      # ms, physiologically plausible window for a measured QT
@@ -46,7 +48,7 @@ def validate(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
     return df[ok].reset_index(drop=True), notes
 
 
-def assess(df: pd.DataFrame, limit_m: float, limit_f: float) -> pd.DataFrame:
+def assess(df: pd.DataFrame, limit_m: float, limit_f: float, kidney_limit: float = 60.0) -> pd.DataFrame:
     out = df.copy()
     rr = 60.0 / out["heart_rate"]
     lim = np.where(out["sex"] == "M", limit_m, limit_f)
@@ -64,6 +66,30 @@ def assess(df: pd.DataFrame, limit_m: float, limit_f: float) -> pd.DataFrame:
         # of 15 for its stated unit was almost certainly entered in the other unit.
         implausible = (mg & (out["creatinine"] > 15)) | (umol & (out["creatinine"] < 15))
         out["Unit check"] = np.where(implausible, "implausible for its unit", "")
+        if {"age", "weight_kg"} <= set(out.columns):
+            out = _kidney(out, mg, umol, implausible, kidney_limit)
+    return out
+
+
+def _kidney(out: pd.DataFrame, mg, umol, implausible, limit: float) -> pd.DataFrame:
+    """Cockcroft-Gault CrCl vs CKD-EPI 2021 eGFR against one threshold.
+
+    Rows with an implausible or unknown unit, or missing age/weight/creatinine, get no verdict.
+    """
+    scr = pd.Series(np.nan, index=out.index)
+    scr[mg] = out.loc[mg, "creatinine"]
+    scr[umol] = out.loc[umol, "creatinine"] / F.MICROMOL_PER_MG_DL_CREATININE
+    usable = scr.gt(0) & ~implausible & out["age"].between(18, 120) & out["weight_kg"].between(25, 300)
+    cg = pd.Series(np.nan, index=out.index)
+    epi = pd.Series(np.nan, index=out.index)
+    for i in out.index[usable]:
+        sex = out.at[i, "sex"]
+        cg[i] = F.cockcroft_gault(out.at[i, "age"], out.at[i, "weight_kg"], scr[i], sex)
+        epi[i] = F.ckd_epi_2021(out.at[i, "age"], scr[i], sex)
+    out["CrCl Cockcroft-Gault"] = cg.round()
+    out["eGFR CKD-EPI 2021"] = epi.round()
+    flip = usable & ((cg >= limit) != (epi >= limit))
+    out["Kidney formula-sensitive"] = np.where(flip, "yes", "")
     return out
 
 
@@ -77,3 +103,20 @@ def sample_log(ecgs: pd.DataFrame, n: int = 40, seed: int = 11) -> pd.DataFrame:
                         "creatinine": rng.normal(0.95, 0.2, n).round(2), "creatinine_unit": "mg/dL"})
     log.loc[[4, 17], "creatinine"] = [84.0, 97.0]
     return log
+
+
+def why_flagged(out: pd.DataFrame, kidney_limit: float = 60.0) -> pd.DataFrame:
+    """A compact view: one plain-language reason line per flagged patient."""
+    rows = []
+    for _, r in out.iterrows():
+        why = []
+        if r.get("Formula-sensitive") == "yes":
+            why.append(f"Heart: Bazett {r['QTc Bazett']} ms ({r['Bazett']}) vs Fridericia "
+                       f"{r['QTc Fridericia']} ms ({r['Fridericia']})")
+        if r.get("Kidney formula-sensitive") == "yes":
+            why.append(f"Kidney: Cockcroft-Gault {r['CrCl Cockcroft-Gault']:.0f} vs CKD-EPI "
+                       f"{r['eGFR CKD-EPI 2021']:.0f} at a {kidney_limit:g} mL/min limit")
+        if r.get("Unit check"):
+            why.append(f"Unit: creatinine {r['creatinine']:g} is implausible in {r.get('creatinine_unit', '')}")
+        rows.append({"id": r["id"], "sex": r["sex"], "Why flagged": " · ".join(why)})
+    return pd.DataFrame(rows)

@@ -27,9 +27,19 @@ were misclassified. A registry entry may omit the formula even when the full pro
   a QTc calculator, and charts of the findings.
 - **Check a trial:** enter any ClinicalTrials.gov ID (fetched live) or paste eligibility text. Fixed rules and a
   machine-learning model each read every QT line; disagreements are sent to a person.
-- **Check a screening log:** upload a CSV; flags patients whose verdict depends on the formula, and creatinine values
-  implausible for their unit (the kind of conversion error in FDA's 2021 warning letter to Dr Joseph A. Zadra).
-- Uploaded files are processed in memory and never stored.
+- **Check a screening log:** upload a CSV; flags patients whose heart verdict depends on Bazett vs Fridericia, whose
+  kidney verdict depends on Cockcroft-Gault vs CKD-EPI 2021 at the trial's limit, and creatinine values implausible for
+  their unit (the kind of conversion error in FDA's 2021 warning letter to Dr Joseph A. Zadra). Each flag comes with a
+  plain-language reason.
+
+## Safety and privacy
+
+- Uploaded files are processed in memory for the visitor's session and never written to disk (5 MB, 5,000 rows max).
+- Every piece of outside text (trial titles and criteria, file names) is HTML-escaped before display; tests cover this.
+- Inputs are validated (column names, sex, QT 200-800 ms, heart rate 20-250 bpm); bad rows are set aside with a reason.
+- Trial lookups use the public ClinicalTrials.gov API, cached for 6 hours, with clear messages for unknown IDs and outages.
+- Streamlit usage statistics are off; error details are hidden from visitors.
+- Every chart carries a screen-reader description and a data table.
 
 ## Run it
 

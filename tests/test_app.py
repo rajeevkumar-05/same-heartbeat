@@ -52,3 +52,18 @@ def test_bad_trial_id_is_explained_not_crashed():
     at.run()
     assert not at.exception
     assert any("NCT" in w.value for w in at.warning)
+
+
+def test_highlight_escapes_html_and_marks_limits():
+    from sameheartbeat.ui import highlight
+    out = highlight("QTc > 470 msec <script>alert(1)</script>; QTcF 450ms; platelets 100")
+    assert "<script>" not in out and "&lt;script&gt;" in out
+    assert "<mark>470 msec</mark>" in out and "<mark>450ms</mark>" in out
+    assert "<mark>100" not in out
+
+
+def test_rule_card_escapes_trial_text():
+    from sameheartbeat.ui import rule_card
+    card = rule_card({"text": "<img src=x onerror=alert(1)> QTc > 470 ms", "rules": "qtc_unnamed",
+                      "ml": "qtc_unnamed", "agree": True}, {"qtc_unnamed": "Limit · NO formula"})
+    assert "<img" not in card and "&lt;img" in card
