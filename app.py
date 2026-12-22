@@ -178,7 +178,7 @@ with tab_over, safe("overview"):
                       f"{reg['n_not_named']:,} of {reg['n_with_qtc_cutoff']:,} cancer trials with a QTc limit name no formula",
                       reg["not_named_pct"]), unsafe_allow_html=True)
     k[3].markdown(kpi("Reader accuracy", f"{t['ml']['accuracy'] * 100:.1f}%",
-                      f"ML model on {t['n_lines']} hand-labelled lines from trials it never saw",
+                      f"ML model on {t['n_lines']} separately labelled lines from trials it never saw",
                       t["ml"]["accuracy"] * 100), unsafe_allow_html=True)
 
     st.markdown(f"""<div class="steps">
@@ -323,7 +323,7 @@ with tab_over, safe("overview"):
 with tab_trial, safe("trial checker"):
     with card("trial_in"):
         st.markdown("<div class='card-title'>Check any trial's heart rules</div>"
-                    "<div class='card-sub'>Enter a ClinicalTrials.gov ID or paste eligibility text. Two independent readers "
+                    "<div class='card-sub'>Enter a ClinicalTrials.gov ID or paste eligibility text. Two readers "
                     "(fixed rules and a machine-learning model) mark every QT line; where they disagree, a person should check.</div>",
                     unsafe_allow_html=True)
         ex_rows = pd.concat([reg_rows[reg_rows.label == "not_named"].sort_values("nct").head(5),
@@ -436,9 +436,9 @@ QT (pulled 20 Dec 2026). A trial counts as "not named" if it sets a QT/QTc limit
 registry criteria. The full protocol may still name one.
 
 **Readers.** Fixed rules, plus a TF-IDF + logistic-regression model trained on {ev['n_train_lines']:,} lines labelled by
-the rules. On {ev['test']['n_lines']} hand-labelled lines from 120 trials held out from training and tuning: rules
-{ev['test']['rules']['accuracy'] * 100:.1f}%, model {ev['test']['ml']['accuracy'] * 100:.1f}%. The labels were made by the
-builders and are published in the repository (data/hand_labels.json).
+the rules. On {ev['test']['n_lines']} separately labelled lines from 120 trials held out from training and tuning: rules
+{ev['test']['rules']['accuracy'] * 100:.1f}%, model {ev['test']['ml']['accuracy'] * 100:.1f}%. The labels were assigned
+line by line by an AI assistant (Claude), not by clinical experts, and are published for checking (data/hand_labels.json).
 
 **Documented harm.** FDA warning letter to Joseph A. Zadra, MD, 14 Oct 2021: an enrolled subject did not meet inclusion
 criteria and received study drug after a study coordinator's error converting laboratory values.

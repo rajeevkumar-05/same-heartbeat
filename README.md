@@ -18,7 +18,7 @@ Same Heartbeat measures how big that gap is, on real data, and gives trial teams
 | …at heart rates above 100 bpm | **35.6%** | PhysioNet PTB-XL+ |
 | Cancer trials with a QTc limit that name no formula | **43.4%** (4,258 of 9,809) | ClinicalTrials.gov, pulled 20 Dec 2026 |
 | …among trials started 2023-2026 | 31.7% | ClinicalTrials.gov |
-| Accuracy reading trial rules (held-out, hand-labelled) | 99.4% rules · 99.4% ML model (169 lines) | this repository |
+| Accuracy reading trial rules (held-out lines, labelled separately by an AI assistant) | 99.4% rules · 99.4% ML model (169 lines) | this repository |
 
 PTB-XL patients are not cancer patients: these numbers show how much the formula matters, not how many trial patients
 were misclassified. A registry entry may omit the formula even when the full protocol names it.
@@ -88,7 +88,8 @@ Registry results change as ClinicalTrials.gov is updated.
   units, and misspellings such as "Fredericia", "Frediricia", "Bazzett").
 - `sameheartbeat/classifier.py`: character and word n-gram TF-IDF + logistic regression, trained on 13,755 lines.
   Rules were tuned on a separate dev set (`data/hand_labels.json` → `dev`); the `test` set comes from 120 trials never
-  looked at while tuning. Labels were made by the builders; spot-checks are welcome.
+  looked at while tuning. Labels were assigned line by line by an AI assistant (Claude), not by clinical
+  experts; spot-checks are welcome.
 - `sameheartbeat/checker.py`, `sameheartbeat/screening.py`: the trial and screening-log checks, with input validation.
 
 ## Data and licences
