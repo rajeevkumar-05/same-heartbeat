@@ -200,14 +200,14 @@ with tab_over, safe("overview"):
         bd = pd.DataFrame({"Time (ms)": beat["t_ms"], "mV": beat["mv"]})
         bd = bd[bd["Time (ms)"].between(250, 950)]
         band = alt.Chart(pd.DataFrame({"a": [beat["qrs_on_ms"]], "b": [beat["t_off_ms"]]})).mark_rect(
-            color=FRID, opacity=.10).encode(x=alt.X("a:Q", scale=alt.Scale(domain=[250, 950], nice=False, zero=False)), x2="b:Q")
+            color=FRID, opacity=.10).encode(x=alt.X("a:Q", scale=alt.Scale(domain=[250, 950], nice=False, zero=False)), x2="b:Q", tooltip=alt.value(None))
         trace = alt.Chart(bd).mark_line(strokeWidth=2, color=INK).encode(
             x=alt.X("Time (ms):Q", title="Time (ms)", scale=alt.Scale(domain=[250, 950], nice=False)),
             y=alt.Y("mV:Q", title="Lead II (mV)"),
             tooltip=[alt.Tooltip("Time (ms):Q", format=".0f"), alt.Tooltip("mV:Q", format=".2f")])
         qt_lbl = alt.Chart(pd.DataFrame({"x": [(beat["qrs_on_ms"] + beat["t_off_ms"]) / 2], "y": [max(beat["mv"]) * .98],
                                          "t": [f"QT = {int(ex.QT)} ms"]})).mark_text(fontWeight="bold", color=FRID,
-                                                                                    fontSize=13).encode(x="x:Q", y="y:Q", text="t:N")
+                                                                                    fontSize=13).encode(x="x:Q", y="y:Q", text="t:N", tooltip=alt.value(None))
         st.altair_chart(styled(alt.layer(band, trace, qt_lbl), 190, "ECG lead II heartbeat with the 364 millisecond QT interval shaded"), width="stretch")
         c1, c2 = st.columns(2)
         for col, name, val, color in [(c1, "Bazett", int(ex.QTcB), BAZ), (c2, "Fridericia", int(ex.QTcF), FRID)]:
@@ -279,8 +279,8 @@ with tab_over, safe("overview"):
             tooltip=[alt.Tooltip("ecg_id:Q", title="ECG"), alt.Tooltip("HR:Q", format=".0f"), "QT", "QTcB", "QTcF", "Result"]
         ).transform_calculate(order="datum.Result == 'Same answer' ? 0 : 1")
         rules = alt.Chart(pd.DataFrame({"v": [450]}))
-        st.altair_chart(styled(desc="Scatter of Bazett against Fridericia QTc for 2,500 ECGs from men, with 450 millisecond limit lines; points excluded by only one formula are highlighted", c=alt.layer(pts, rules.mark_rule(strokeDash=[4, 4], color=INK2).encode(x="v:Q"),
-                                         rules.mark_rule(strokeDash=[4, 4], color=INK2).encode(y="v:Q"))), width="stretch")
+        st.altair_chart(styled(desc="Scatter of Bazett against Fridericia QTc for 2,500 ECGs from men, with 450 millisecond limit lines; points excluded by only one formula are highlighted", c=alt.layer(pts, rules.mark_rule(strokeDash=[4, 4], color=INK2).encode(x="v:Q", tooltip=alt.value(None)),
+                                         rules.mark_rule(strokeDash=[4, 4], color=INK2).encode(y="v:Q", tooltip=alt.value(None)))), width="stretch")
         counts = men.Result.value_counts().reindex(dom, fill_value=0)
         st.markdown(f"<span class='small'>In this sample: {counts['Bazett only excludes']} excluded by Bazett only, "
                     f"{counts['Fridericia only excludes']} by Fridericia only.</span>", unsafe_allow_html=True)
