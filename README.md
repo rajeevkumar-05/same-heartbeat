@@ -2,7 +2,7 @@
 
 **One heartbeat, two formulas, two answers about who gets into a cancer trial.**
 
-**Live app: https://same-heartbeat.streamlit.app/** · [51-second walkthrough](screenshots/app-walkthrough.mp4)
+**Live app: https://same-heartbeat.streamlit.app/**
 
 Before a cancer trial, an ECG decides who may take part: the corrected QT interval (QTc) must be under a limit such as
 450 ms. But QTc can be calculated with several formulas, and they disagree. Many trial rules set the limit without
